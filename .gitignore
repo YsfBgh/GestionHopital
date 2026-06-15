@@ -1,0 +1,12 @@
+build/
+.project
+.classpath
+.settings/
+*.class
+*.jar
+*.war
+*.zip
+.DS_Store
+.vscode/
+*.log
+target/
